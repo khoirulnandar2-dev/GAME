@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gfamee — Game & Kreativitas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Gfamee</a>
+      <nav class="nav" id="nav">
+        <a href="#features">Fitur</a>
+        <a href="#gallery">Galeri</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+      <button id="menuBtn" class="menu-btn" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Bermain, Berkarya, dan Berbagi di Gfamee</h1>
+          <p>Bergabunglah dengan komunitas kreator game dan nikmati pengalaman bermain yang unik.</p>
+          <p><a class="btn" href="#features">Mulai Sekarang</a></p>
+        </div>
+        <div class="hero-art">
+          <img src="https://picsum.photos/seed/gfamee/600/380" alt="Ilustrasi game" />
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <h2>Fitur Unggulan</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Komunitas Aktif</h3>
+            <p>Temukan teman dan kolaborator dari berbagai latar belakang.</p>
+          </article>
+          <article class="card">
+            <h3>Alat Pengembangan</h3>
+            <p>Editor sederhana untuk membuat dan berbagi prototipe game.</p>
+          </article>
+          <article class="card">
+            <h3>Event & Turnamen</h3>
+            <p>Ikuti kompetisi dan menangkan hadiah menarik.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <div class="container">
+        <h2>Galeri</h2>
+        <div class="masonry">
+          <img src="https://picsum.photos/seed/a/400/300" alt="Screenshot 1">
+          <img src="https://picsum.photos/seed/b/400/500" alt="Screenshot 2">
+          <img src="https://picsum.photos/seed/c/400/350" alt="Screenshot 3">
+          <img src="https://picsum.photos/seed/d/400/450" alt="Screenshot 4">
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Kontak</h2>
+        <p>Kirim pesan untuk berkolaborasi atau menanyakan informasi lebih lanjut.</p>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Terima kasih! Pesan Anda terkirim.')">
+          <input type="text" placeholder="Nama" required>
+          <input type="email" placeholder="Email" required>
+          <textarea placeholder="Pesan" rows="4" required></textarea>
+          <button class="btn" type="submit">Kirim</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Gfamee — Dibuat dengan ♡</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
